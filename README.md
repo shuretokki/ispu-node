@@ -86,6 +86,8 @@ Run `just --list` to see every command.
 
 ## Credits and license
 
+Built by Tri Rianto Utomo (`@shuretokki`), Maliq Rafaldo (`@maling1326`), Dhani Rakha Aditya Rahma (`@justnewbie16`), Syauqi Ihsan Ramadhan (`@Sir01ok`), and Carmelio Sifandra Amiano (`@LiloL-Kill-CS`).
+
 The code is under the Apache License 2.0, and the full text is in `LICENSE`. Run `reuse lint` to check the license data.
 
 The training data is Chen, S. (2017), [Beijing Multi-Site Air Quality](https://doi.org/10.24432/C5RK5G), UCI Machine Learning Repository, under CC BY 4.0.
