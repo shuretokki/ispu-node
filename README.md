@@ -60,7 +60,7 @@ Node-RED shows readings from telemetry topic and sends your mute switch to comma
 just dashboard
 ```
 
-The widgets move only while a simulation runs, so please start `just scenario mqtt-roundtrip` in a second terminal. The **Mute alarm** switch sends `mute` or `unmute` to the device.
+The widgets move only while a simulation runs, so please start `just scenario mqtt-roundtrip` in a second terminal. The **Mute alarm** switch sends `mute` or `unmute` to `ispu-node-4fe22d46/command`, while the device publishes JSON readings every 2 seconds to `ispu-node-4fe22d46/telemetry`.
 
 ## Retraining the model
 
